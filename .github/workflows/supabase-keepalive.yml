@@ -16,7 +16,6 @@ jobs:
         run: |
           code=$(curl -s -o /dev/null -w "%{http_code}" \
             "https://ijvahuvmxbnbzxfqvbsh.supabase.co/rest/v1/projects?select=id&limit=1" \
-            -H "apikey: sb_publishable_HwoHHyP_XNn-azHZxSNXNg_Rg4KG9eh" \
-            -H "Authorization: Bearer sb_publishable_HwoHHyP_XNn-azHZxSNXNg_Rg4KG9eh")
+            -H "apikey: sb_publishable_HwoHHyP_XNn-azHZxSNXNg_Rg4KG9eh")
           echo "HTTP $code"
           test "$code" = "200"
